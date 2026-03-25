@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MarsRoverKata.Domain/MarsRoverKata.Domain.csproj" Id="a8765e89-cbb6-4b5e-b112-e5052ca379f9" />
+  <Project Path="MarsRoverKata.UnitTests/MarsRoverKata.UnitTests.csproj" />
+</Solution>
